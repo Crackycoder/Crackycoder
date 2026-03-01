@@ -1,6 +1,6 @@
 # Navadheep G P
 
-AI & Data Science Undergraduate | Machine Learning Developer | Aspiring Quant Engineer
+AI & Data Science Undergraduate 
 
 ---
 
