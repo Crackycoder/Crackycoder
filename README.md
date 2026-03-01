@@ -48,6 +48,7 @@ Developed an AI-powered health assistance chatbot designed to provide preliminar
 
 ### Deepfake / Real Detection System (B2B Model)
 Designed a deep learning–based media authenticity detection system capable of identifying manipulated (deepfake) images and videos. Built as a scalable B2B solution for enterprises to detect synthetic media using CNN-based architectures and feature-level analysis for high accuracy and reliability.
+
 ---
 
 ## Current Focus
