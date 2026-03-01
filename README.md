@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Navadheep G P 👋
 
-<!--
-**Crackycoder/Crackycoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 B.Tech (AI & Data Science) Student
+- 📍 Bangalore, India
+- 📊 Passionate about Trading & Financial Markets
+- 🤖 Interested in AI, Machine Learning & Quantitative Systems
+- ⚡ Working towards becoming a High-Frequency Trading Engineer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+**Languages**
+- Python
+- SQL
+- C++
+
+**AI & Data Science**
+- Machine Learning
+- Computer Vision
+- Data Analysis
+- Deep Learning (Basics)
+
+**Tools**
+- OpenCV
+- Pandas
+- NumPy
+- Git & GitHub
+- MySQL
+
+---
+
+## 🔥 Projects
+
+### 📌 Face Recognition Attendance System
+Built a real-time face recognition system using OpenCV and face_recognition to automatically mark attendance.
+
+### 📌 AI-Based Waste Classification
+Smart recycling system using deep learning models.
+
+---
+
+## 📈 Current Focus
+- Advanced Machine Learning
+- Quantitative Trading Systems
+- High-Performance Computing
+
+---
+
+## 📫 Connect With Me
+- 📧 Email: navadheepgp@gmail.com
+- 🔗 LinkedIn: https://www.linkedin.com/in/navadheep-gp
+- 💻 GitHub: https://github.com/NavadheepGP
+
+---
+
+⭐ Always building. Always learning.
