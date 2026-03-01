@@ -1,58 +1,66 @@
-# Hi, I'm Navadheep G P 👋
+# Navadheep G P
 
-## 🚀 About Me
-- 🎓 B.Tech (AI & Data Science) Student
-- 📍 Bangalore, India
-- 📊 Passionate about Trading & Financial Markets
-- 🤖 Interested in AI, Machine Learning & Quantitative Systems
-- ⚡ Working towards becoming a High-Frequency Trading Engineer
+AI & Data Science Undergraduate | Machine Learning Developer | Aspiring Quant Engineer
 
 ---
 
-## 🛠️ Technical Skills
+## About Me
 
-**Languages**
+I am a B.Tech student specializing in Artificial Intelligence and Data Science with a strong interest in building real-world AI systems and quantitative trading models.
+
+I focus on:
+- Machine Learning & Deep Learning
+- Computer Vision Systems
+- Data Engineering & SQL
+- Financial Markets & Algorithmic Trading
+- High-Performance and Low-Latency Systems
+
+---
+
+## Technical Skills
+
+### Programming
 - Python
 - SQL
 - C++
+- Basic Java
 
-**AI & Data Science**
-- Machine Learning
-- Computer Vision
-- Data Analysis
-- Deep Learning (Basics)
+### AI / ML
+- Supervised & Unsupervised Learning
+- Model Evaluation & Optimization
+- Feature Engineering
+- Computer Vision (OpenCV)
 
-**Tools**
-- OpenCV
+### Tools & Technologies
 - Pandas
 - NumPy
+- Scikit-learn
+- OpenCV
 - Git & GitHub
 - MySQL
 
 ---
 
-## 🔥 Projects
+## Projects
 
-### 📌 Face Recognition Attendance System
-Built a real-time face recognition system using OpenCV and face_recognition to automatically mark attendance.
+### AI Health Chatbot
+Developed an AI-powered health assistance chatbot designed to provide preliminary symptom guidance and general health information using NLP techniques and structured medical datasets. Built with a focus on conversational accuracy, response relevance, and scalable deployment.
 
-### 📌 AI-Based Waste Classification
-Smart recycling system using deep learning models.
-
+### Deepfake / Real Detection System (B2B Model)
+Designed a deep learning–based media authenticity detection system capable of identifying manipulated (deepfake) images and videos. Built as a scalable B2B solution for enterprises to detect synthetic media using CNN-based architectures and feature-level analysis for high accuracy and reliability.
 ---
 
-## 📈 Current Focus
+## Current Focus
+
 - Advanced Machine Learning
 - Quantitative Trading Systems
-- High-Performance Computing
+- Algorithm Optimization
+- System Performance Improvement
 
 ---
 
-## 📫 Connect With Me
-- 📧 Email: navadheepgp@gmail.com
-- 🔗 LinkedIn: https://www.linkedin.com/in/navadheep-gp
-- 💻 GitHub: https://github.com/NavadheepGP
+## Contact
 
----
-
-⭐ Always building. Always learning.
+Email: navadheepgp@gmail.com  
+LinkedIn:https://www.linkedin.com/in/navadheep-g-p-4301a4286/?trk=opento_sprofile_topcard
+GitHub: https://github.com/Crackycoder
